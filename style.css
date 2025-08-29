@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f9fafb;
+    min-height: 100vh;
+}
+
+/* Navigation */
+#navbar {
+    background: white;
+    position: fixed;
+    width: 100%;
+    height: 8%;
+    z-index: 2;
+}
+
+.logo-menu {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+.logo{
+    font-size: 25px;
+    color: black;
+    font-weight: bold;
+} 
+.menu{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+.lien a {
+    text-decoration: none;
+    color: #666;
+}
+.lien:hover{
+    color: black;
+    text-decoration: dashed;
+}
+
+/* Hero 'Message d'accueil' */
+
+#hero{
+    height: 50%;
+    width: 80%;
+    align-items: center;
+    justify-content: center;
+    background-image: url(img/hotel.jpg);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    display: flex;
+    top: 9%;
+    left: 10%;
+    right: 10%;
+}
+#message h2{
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+}
+/* nos services */
+.contener{
+    max-width: 80%;
+    padding: 5px 20px;
+    margin: 0 auto;
+    top: 62%;
+    position: absolute;
+    left: 10%;
+    right: 10%;
+}
+.titre-service, .titre-contact {
+    font-size: 32px;
+    font-weight: bold;
+    text-align: center;
+    color: #111;
+    margin-bottom: 48px;
+}
+.les-services {
+    display: flex;
+    gap: 32px;
+}
+.le-service {
+    text-align: center;
+    width: 35%;
+}
+.hebergement, .restaurant, .sport{
+    width: 100%;
+    height: 192px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+.hebergement {
+    background-image: url(img/hebergement.jpg);
+}
+.restaurant {
+    background-image: url(img/restaurant.jpg);
+}
+.sport {
+    background-image: url(img/sport.jpg);
+}
+
+/* contact */
+#contact{
+    top: 98%;
+    position: absolute;
+    width: 80%;
+    justify-items: center;
+    padding: 64px 0;
+}
+.titre-contact{
+    margin-left: 25%;
+}
+#formulaire{
+    max-width: 900px;
+    margin-left: 30%;
+    padding: 32px;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #A4E7FF;
+    
+}
+#formulaire div {
+    margin-bottom: 25px;
+    display: flex;
+    gap: 10px;
+}
+#formulaire div label{
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 8px;
+}
+input, textarea{
+    width: 85%;
+    padding: 8px 12px;
+    border: 1px solid #A4E7FF;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+#send-buttom{
+    border: none;
+    background-color: #A4E7FF;
+    width: 85px;
+    height: 35px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-left: 700px;
+}
+#error{
+    display: none;
+    color: red;
+}
+
+/* Footer */
+
+#footer{
+    top: 1550px;
+    position: absolute;
+    width: 100%;
+    height: 35%;
+    padding: 48px;
+    background-color: #A4E7FF;
+}
+.footer-contener{
+    display: flex;
+    gap: 200px;
+    margin: 0 100px;
+    padding: 0 90px;
+}
+.div-footer h3{
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+.div-footer h4{
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+.div-footer p{
+    color: #111;
+    margin-bottom: 8px;
+}
+.div-footer ul{
+    list-style: none;
+}
+.div-footer ul li {
+    margin-bottom: 8px;
+}
+.div-footer ul li a {
+    color: #111;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+.copyright{
+    text-align: center;
+    justify-content: center;
+    margin-top: 45px;
+}

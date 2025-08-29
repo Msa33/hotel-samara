@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Samara Hôtel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <!-- Les menus de navigation -->
+    <header id="navbar">
+        <div class="logo-menu">
+            <h1 class="logo">Samara Hôtel</h1>
+            <ul class="menu">
+                <li class="lien"><a href="#hero">Accueil</a></li>
+                <li class="lien"><a href="#service">Services</a></li>
+                <li class="lien"><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <main>
+        <div id="hero">
+            <div>
+                <div id="message">
+                    <h2>Bienvenue à Samara Hôtel</h2>
+                </div>
+            </div>
+        </div>
+        <div id="service">
+            <div class="contener">
+                <h3 class="titre-service">Nos services</h3>
+                <div class="les-services">
+                    <div class="le-service">
+                        <div class="hebergement"></div>
+                        <h4>Hébergements</h4>
+                    </div>
+                    <div class="le-service">
+                        <div class="restaurant"></div>
+                        <h4>Restaurant</h4>
+                    </div>
+                    <div class="le-service">
+                        <div class="sport"></div>
+                        <h4>Salle de sport</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="contact">
+            <div class="conteneur-contact">
+                <h3 class="titre-contact">Contacter nous</h3>
+                <form id="formulaire">
+                    <div class="">
+                        <label for="">Nom et prénom :</label>
+                        <input type="text" id="nom"><br>
+                        <span id="error">Veuillez inserer votre Nom et Prénom'</span>
+                    </div>
+                    <div class="">
+                        <label for="mail">Email :</label>
+                        <input type="email" id="mail"><br>
+                        <span id="error">Veuillez inserer votre adresse mail</span>
+                    </div>
+                    <div class="">
+                        <label for="sujet">Sujet</label>
+                        <input type="text" id="sujet">
+                    </div>
+                    <div class="">
+                        <label for="messages">Message</label>
+                        <textarea type="text" id="messages"></textarea><br>
+                        <span id="error">Veuillez inserer votre message</span>
+                    </div>
+                    <p id="succès"></p>
+                    <button id="send-buttom">Envoyer</button>
+                </form>
+            </div>
+        </div>
+        
+    </main>
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-contener">
+                <!-- Informations Hôtel -->
+                <div class="div-footer">
+                    <h3>Samara Hôtel</h3>
+                    
+                </div>
+                <!-- Liens rapides -->
+                <div class="div-footer">
+                    <h4>Liens rapides</h4>
+                    <ul>
+                        <li><a href="#hero">Accueil</a></li>
+                        <li><a href="#service">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="div-footer">
+                    <h4>Partenaires</h4>
+                    <ul>
+                        <li><a href="#">ABC</a></li>
+                        <li><a href="#">MNO</a></li>
+                        <li><a href="#">XYZ</a></li>
+                        
+                    </ul>
+                </div>
+                <!-- Contact -->
+                <div class="div-footer">
+                    <h4>Réseaux Sociaux</h4>
+                    <p>  Facebook</p>
+                    <p>  Linkedin </p>
+                    <p>  X </p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>Copyright 2025 Samara Hôtel. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
